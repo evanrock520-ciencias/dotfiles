@@ -1,0 +1,79 @@
+{
+  "logo": {
+    "type": "kitty",
+    "source": "/home/evanmm/.config/fastfetch/logos/bb8-simple.png",
+    "padding": {
+      "top": 0,
+      "right": 4
+    },
+    "color": {
+      "1": "#cc63ff",
+      "2": "#ca63dc"
+    },
+    "height": 11
+  },
+  "display": {
+    "separator": "  ",
+    "key": {
+      "width": 10
+    },
+    "color": {
+      "keys": "#ccbeff",
+      "title": "#cac3dc"
+    },
+    "percent": {
+      "color": {
+        "green": "#eeb8cb",
+        "yellow": "#ccbeff",
+        "red": "#ffb4ab"
+      }
+    }
+  },
+  "modules": [
+    "title",
+    "break",
+    {
+      "type": "os",
+      "key": "OS",
+      "format": "{pretty-name}"
+    },
+    {
+      "type": "kernel",
+      "key": "Kernel",
+      "format": "{release}"
+    },
+    {
+      "type": "wm",
+      "key": "WM"
+    },
+    {
+      "type": "terminal",
+      "key": "Terminal"
+    },
+    {
+      "type": "display",
+      "key": "Display",
+      "format": "{width}×{height}{?refresh-rate} @ {refresh-rate} Hz{?}"
+    },
+    "break",
+    {
+      "type": "cpu",
+      "key": "CPU",
+      "format": "{name}"
+    },
+    {
+      "type": "gpu",
+      "key": "GPU",
+      "format": "{name}"
+    },
+    {
+      "type": "memory",
+      "key": "Memory"
+    },
+    {
+      "type": "battery",
+      "key": "Battery",
+      "format": "{capacity} · {status}"
+    }
+  ]
+}

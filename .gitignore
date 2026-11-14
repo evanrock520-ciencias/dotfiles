@@ -1,0 +1,9 @@
+*.bak
+*.bak-*
+*.backup*
+*.before-*
+*~
+.DS_Store
+.env
+.env.*
+fish_variables

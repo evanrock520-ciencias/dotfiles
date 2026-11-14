@@ -1,0 +1,117 @@
+{
+  "document": {
+    "block_prefix": "\n",
+    "block_suffix": "\n",
+    "color": "#e6e1e9",
+    "margin": 2
+  },
+  "block_quote": {
+    "indent": 1,
+    "indent_token": "│ ",
+    "color": "#cac4cf"
+  },
+  "list": {
+    "level_indent": 2
+  },
+  "heading": {
+    "block_suffix": "\n",
+    "color": "#ccbeff",
+    "bold": true
+  },
+  "h1": {
+    "prefix": " ",
+    "suffix": " ",
+    "color": "#33275e",
+    "background_color": "#ccbeff",
+    "bold": true
+  },
+  "h2": {
+    "prefix": "## "
+  },
+  "h3": {
+    "prefix": "### "
+  },
+  "h4": {
+    "prefix": "#### "
+  },
+  "h5": {
+    "prefix": "##### "
+  },
+  "h6": {
+    "prefix": "###### ",
+    "color": "#ccbeff",
+    "bold": false
+  },
+  "strikethrough": {
+    "crossed_out": true
+  },
+  "emph": {
+    "italic": true
+  },
+  "strong": {
+    "bold": true
+  },
+  "hr": {
+    "color": "#938f99",
+    "format": "\n--------\n"
+  },
+  "item": {
+    "block_prefix": "• "
+  },
+  "enumeration": {
+    "block_prefix": ". "
+  },
+  "task": {
+    "ticked": "[✓] ",
+    "unticked": "[ ] "
+  },
+  "link": {
+    "color": "#cac3dc",
+    "underline": true
+  },
+  "link_text": {
+    "color": "#ccbeff",
+    "bold": true
+  },
+  "image": {
+    "color": "#eeb8cb",
+    "underline": true
+  },
+  "image_text": {
+    "color": "#938f99"
+  },
+  "code": {
+    "prefix": " ",
+    "suffix": " ",
+    "color": "#eeb8cb",
+    "background_color": "#48454e"
+  },
+  "code_block": {
+    "color": "#e6e1e9",
+    "margin": 2,
+    "chroma": {
+      "text": { "color": "#e6e1e9" },
+      "error": {
+        "color": "#690005",
+        "background_color": "#ffb4ab"
+      },
+      "comment": { "color": "#938f99" },
+      "keyword": { "color": "#ccbeff" },
+      "keyword_reserved": { "color": "#eeb8cb" },
+      "keyword_type": { "color": "#cac3dc" },
+      "operator": { "color": "#eeb8cb" },
+      "punctuation": { "color": "#cac4cf" },
+      "name": { "color": "#e6e1e9" },
+      "name_builtin": { "color": "#ccbeff" },
+      "name_function": { "color": "#ccbeff" },
+      "literal_number": { "color": "#cac3dc" },
+      "literal_string": { "color": "#cac3dc" },
+      "generic_deleted": { "color": "#ffb4ab" },
+      "generic_inserted": { "color": "#cac3dc" },
+      "background": { "background_color": "#141318" }
+    }
+  },
+  "definition_description": {
+    "block_prefix": "\n🠶 "
+  }
+}

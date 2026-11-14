@@ -1,0 +1,32 @@
+[general]
+directory = "~/Pictures/Wallpapers"
+backend = "command"
+
+[backend.command]
+apply = "noctalia msg wallpaper-set {path}"
+
+[window]
+preview = false
+position = "center"
+background = "none"
+margin = 16
+radius = 0
+
+[animation]
+navigation_ms = 280
+zoom_percent = 0
+
+[grid]
+carousel = true
+columns = 5
+edge = "peek"
+spacing = 16
+radius = 0
+border_width = 0
+shadow_width = 0
+ring_width = 2
+
+[thumbnail]
+width = 450
+height = 450
+
