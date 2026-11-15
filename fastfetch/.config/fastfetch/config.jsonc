@@ -7,8 +7,8 @@
       "right": 4
     },
     "color": {
-      "1": "#cc63ff",
-      "2": "#ca63dc"
+      "1": "#63c7ff",
+      "2": "#63c6dc"
     },
     "height": 11
   },
@@ -18,13 +18,13 @@
       "width": 10
     },
     "color": {
-      "keys": "#ccbeff",
-      "title": "#cac3dc"
+      "keys": "#aac7ff",
+      "title": "#bec6dc"
     },
     "percent": {
       "color": {
-        "green": "#eeb8cb",
-        "yellow": "#ccbeff",
+        "green": "#ddbce0",
+        "yellow": "#aac7ff",
         "red": "#ffb4ab"
       }
     }

@@ -1,15 +1,15 @@
 # Font
 font-family = "IosevkaTerm Nerd Font"
-font-size = 13
+font-size = 14
 
 # Background
-background-opacity = 0.65
-background-blur = 20
+background-opacity = 0.2
+background-blur = 90
 background-opacity-cells = true
 
 # Margins
-window-padding-x = 12
-window-padding-y = 12
+window-padding-x = 24
+window-padding-y = 24
 window-padding-balance = true
 adjust-cell-height = -8%
 

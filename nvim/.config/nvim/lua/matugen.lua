@@ -2,22 +2,22 @@
 
 function M.setup()
   require('base16-colorscheme').setup({
-    base00 = '#141318',
-    base01 = '#201f24',
-    base02 = '#2b292f',
-    base03 = '#938f99',
-    base04 = '#cac4cf',
-    base05 = '#e6e1e9',
-    base06 = '#e6e1e9',
-    base07 = '#e6e1e9',
+    base00 = '#111318',
+    base01 = '#1e2025',
+    base02 = '#282a2f',
+    base03 = '#8e9099',
+    base04 = '#c4c6d0',
+    base05 = '#e2e2e9',
+    base06 = '#e2e2e9',
+    base07 = '#e2e2e9',
     base08 = '#ffb4ab',
-    base09 = '#eeb8cb',
-    base0A = '#cac3dc',
-    base0B = '#ccbeff',
-    base0C = '#eeb8cb',
-    base0D = '#ccbeff',
-    base0E = '#cac3dc',
-    base0F = '#e7dff8',
+    base09 = '#ddbce0',
+    base0A = '#bec6dc',
+    base0B = '#aac7ff',
+    base0C = '#ddbce0',
+    base0D = '#aac7ff',
+    base0E = '#bec6dc',
+    base0F = '#dae2f9',
   })
 
   local hi = function(group, opts)
@@ -25,28 +25,28 @@ function M.setup()
   end
 
   -- telescope.nvim
-  hi('TelescopeNormal',         { fg = '#e6e1e9',          bg = '#141318' })
-  hi('TelescopeBorder',         { fg = '#938f99',             bg = '#141318' })
-  hi('TelescopePromptNormal',   { fg = '#e6e1e9',          bg = '#141318' })
-  hi('TelescopePromptBorder',   { fg = '#938f99',             bg = '#141318' })
-  hi('TelescopePromptPrefix',   { fg = '#ccbeff',             bg = '#141318' })
-  hi('TelescopePromptCounter',  { fg = '#cac4cf',  bg = '#141318' })
-  hi('TelescopePromptTitle',    { fg = '#141318',             bg = '#ccbeff' })
-  hi('TelescopePreviewTitle',   { fg = '#141318',             bg = '#cac3dc' })
-  hi('TelescopeResultsTitle',   { fg = '#141318',             bg = '#eeb8cb' })
-  hi('TelescopeSelection',      { fg = '#e6e1e9',          bg = '#2b292f' })
-  hi('TelescopeSelectionCaret', { fg = '#ccbeff',             bg = '#2b292f' })
-  hi('TelescopeMatching',       { fg = '#ccbeff',             bold = true })
+  hi('TelescopeNormal',         { fg = '#e2e2e9',          bg = '#111318' })
+  hi('TelescopeBorder',         { fg = '#8e9099',             bg = '#111318' })
+  hi('TelescopePromptNormal',   { fg = '#e2e2e9',          bg = '#111318' })
+  hi('TelescopePromptBorder',   { fg = '#8e9099',             bg = '#111318' })
+  hi('TelescopePromptPrefix',   { fg = '#aac7ff',             bg = '#111318' })
+  hi('TelescopePromptCounter',  { fg = '#c4c6d0',  bg = '#111318' })
+  hi('TelescopePromptTitle',    { fg = '#111318',             bg = '#aac7ff' })
+  hi('TelescopePreviewTitle',   { fg = '#111318',             bg = '#bec6dc' })
+  hi('TelescopeResultsTitle',   { fg = '#111318',             bg = '#ddbce0' })
+  hi('TelescopeSelection',      { fg = '#e2e2e9',          bg = '#282a2f' })
+  hi('TelescopeSelectionCaret', { fg = '#aac7ff',             bg = '#282a2f' })
+  hi('TelescopeMatching',       { fg = '#aac7ff',             bold = true })
 
   -- mini.pick
-  hi('MiniPickNormal',         { fg = '#e6e1e9',          bg = '#141318' })
-  hi('MiniPickBorder',         { fg = '#938f99',             bg = '#141318' })
-  hi('MiniPickPrompt',   { fg = '#e6e1e9',          bg = '#141318' })
-  hi('MiniPickPromptPrefix',   { fg = '#ccbeff',             bg = '#141318' })
-  hi('MiniPickBorderText',    { fg = '#141318',             bg = '#ccbeff' })
-  hi('MiniPickMatchCurrent',      { fg = '#e6e1e9',          bg = '#2b292f' })
-  hi('MiniPickPromptCaret', { fg = '#ccbeff',             bg = '#2b292f' })
-  hi('MiniPickMatchRanges',       { fg = '#ccbeff',             bold = true })
+  hi('MiniPickNormal',         { fg = '#e2e2e9',          bg = '#111318' })
+  hi('MiniPickBorder',         { fg = '#8e9099',             bg = '#111318' })
+  hi('MiniPickPrompt',   { fg = '#e2e2e9',          bg = '#111318' })
+  hi('MiniPickPromptPrefix',   { fg = '#aac7ff',             bg = '#111318' })
+  hi('MiniPickBorderText',    { fg = '#111318',             bg = '#aac7ff' })
+  hi('MiniPickMatchCurrent',      { fg = '#e2e2e9',          bg = '#282a2f' })
+  hi('MiniPickPromptCaret', { fg = '#aac7ff',             bg = '#282a2f' })
+  hi('MiniPickMatchRanges',       { fg = '#aac7ff',             bold = true })
 
   -- Keep the terminal transparency. If Normal/NormalFloat keep an opaque
   -- background, snacks.nvim thinks the theme is opaque, draws a black
