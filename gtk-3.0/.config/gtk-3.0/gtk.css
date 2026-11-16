@@ -1,17 +1,11 @@
 @import url("noctalia.css");
 
-/* BEGIN local-thunar-glass */
-/* Thunar glass overlay. Load AFTER Noctalia's GTK 3 stylesheet.
- * The window supplies a single translucent base; child containers stay clear.
- * Uses Noctalia symbolic colors so wallpaper/palette changes keep working.
- */
 window.thunar {
-    background-color: alpha(@window_bg_color, 0.2);
+    background-color: alpha(@window_bg_color, 0.3);
     background-image: none;
     color: @window_fg_color;
 }
 
-/* Clear the existing solid backgrounds without changing text/icon opacity. */
 window.thunar grid,
 window.thunar paned,
 window.thunar notebook,
@@ -28,7 +22,6 @@ window.thunar .sidebar treeview.view {
     background-image: none;
 }
 
-/* A restrained surface tint separates navigation from the file area. */
 window.thunar menubar,
 window.thunar toolbar,
 window.thunar toolbar#location-toolbar,
@@ -44,7 +37,6 @@ window.thunar statusbar label {
     background-color: transparent;
 }
 
-/* Existing Noctalia hover/selection colors remain solid and readable. */
 window.thunar .standard-view exo-icon-view:selected:not(.rubberband),
 window.thunar .standard-view treeview.view:selected:not(.rubberband),
 window.thunar .standard-view .view:selected:not(.rubberband),
@@ -71,11 +63,8 @@ window.thunar scrollbar {
     background-image: none;
 }
 
-/* A little breathing room between files in icon/compact and list views.
- * Thunar's icon grid uses style properties rather than CSS item padding.
- */
 window.thunar .standard-view {
-    -ThunarAbstractIconView-row-spacing: 10;
+    -ThunarAbstractIconView-row-spacing: 12;
     -ThunarAbstractIconView-column-spacing: 12;
 }
 
@@ -84,7 +73,6 @@ window.thunar .standard-view treeview.view {
     -GtkTreeView-horizontal-separator: 12;
 }
 
-/* Menus remain opaque; search and location entries share the glass surface. */
 window.thunar menu,
 window.thunar .menu,
 window.thunar popover {
@@ -118,4 +106,3 @@ window.thunar searchbar > revealer > box {
     background-image: none;
     box-shadow: none;
 }
-/* END local-thunar-glass */
