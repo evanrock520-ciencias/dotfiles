@@ -1,31 +1,32 @@
 {
   "logo": {
-    "type": "kitty",
-    "source": "/home/evanmm/.config/fastfetch/logos/music.jpg",
+    "type": "kitty-icat",
+    "source": "/home/evanmm/.config/fastfetch/logos/ramona-spin.gif",
     "padding": {
       "top": 1,
       "right": 6,
       "left": 6
     },
     "color": {
-      "1": "#b7d063",
-      "2": "#c2ca63"
+      "1": "#ff63b3",
+      "2": "#e6bd63"
     },
-    "height": 11
+    "width": 26,
+    "height": 13
   },
   "display": {
     "separator": "  ",
     "key": {
-      "width": 10
+      "width": 11
     },
     "color": {
-      "keys": "#b7d085",
-      "title": "#c2caab"
+      "keys": "#ffb3b3",
+      "title": "#e6bdbc"
     },
     "percent": {
       "color": {
-        "green": "#a0d0c8",
-        "yellow": "#b7d085",
+        "green": "#e5c18d",
+        "yellow": "#ffb3b3",
         "red": "#ffb4ab"
       }
     }

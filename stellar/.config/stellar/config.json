@@ -1,14 +1,15 @@
 {
-  "current_theme": "a3chron/ctp-blue@1.1",
-  "current_path": "/home/evanmm/.config/stellar/a3chron/ctp-blue/1.1.toml",
-  "previous_theme": "a3chron/phex@1.0",
-  "previous_path": "/home/evanmm/.config/stellar/a3chron/phex/1.0.toml",
+  "current_theme": "a3chron/ctp-green@1.1",
+  "current_path": "/home/evanmm/.config/stellar/a3chron/ctp-green/1.1.toml",
+  "previous_theme": "a3chron/ctp-blue@1.1",
+  "previous_path": "/home/evanmm/.config/stellar/a3chron/ctp-blue/1.1.toml",
   "downloaded_themes": [
     "a3chron/phex",
     "void-div-0/stellar-cat-spacesuit",
-    "a3chron/ctp-blue"
+    "a3chron/ctp-blue",
+    "a3chron/ctp-green"
   ],
-  "applied_hash": "d29f8c39b8a2d0cb1ac03cfa9d3804454a2063ebb2baaad4109ab193d25c1812",
+  "applied_hash": "0fe1f7d100dd921408ec3639b4ddcc61724de3ee8c0f6bf46447999967e6b9f2",
   "install_id": "8ca40514-2fa1-4752-a1a6-812bd34072b2",
   "install_kind": "install",
   "reported_version": "1.8.0",

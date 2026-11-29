@@ -1,9 +1,9 @@
 # Font
-font-family = "IosevkaTerm Nerd Font"
+font-family = "ZedMono Nerd Font"
 font-size = 14
 
 # Background
-background-opacity = 0.2
+background-opacity = 0.5
 background-blur = 90
 background-opacity-cells = true
 

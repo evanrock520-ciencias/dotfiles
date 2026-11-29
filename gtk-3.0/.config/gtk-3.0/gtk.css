@@ -1,7 +1,7 @@
 @import url("noctalia.css");
 
 window.thunar {
-    background-color: alpha(@window_bg_color, 0.3);
+    background-color: alpha(@window_bg_color, 0.5);
     background-image: none;
     color: @window_fg_color;
 }

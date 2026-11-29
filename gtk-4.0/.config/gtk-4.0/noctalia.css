@@ -7,9 +7,9 @@
 /* App-scoped CSS of enabled community GTK extensions; Noctalia maintains this file. */
 @import url("noctalia-extensions.css");
 
-@define-color accent_color #b7d085;
-@define-color accent_bg_color #b7d085;
-@define-color accent_fg_color #253600;
+@define-color accent_color #ffb3b3;
+@define-color accent_bg_color #ffb3b3;
+@define-color accent_fg_color #561d20;
 
 @define-color destructive_bg_color #ffb4ab;
 @define-color destructive_fg_color #690005;
@@ -17,35 +17,35 @@
 @define-color error_bg_color #ffb4ab;
 @define-color error_fg_color #690005;
 
-@define-color window_bg_color #12140d;
-@define-color window_fg_color #e3e3d8;
+@define-color window_bg_color #1a1111;
+@define-color window_fg_color #f0dede;
 
-@define-color view_bg_color #12140d;
-@define-color view_fg_color #e3e3d8;
+@define-color view_bg_color #1a1111;
+@define-color view_fg_color #f0dede;
 
-@define-color headerbar_bg_color #12140d;
-@define-color headerbar_fg_color #e3e3d8;
+@define-color headerbar_bg_color #1a1111;
+@define-color headerbar_fg_color #f0dede;
 @define-color headerbar_backdrop_color @window_bg_color;
 
-@define-color popover_bg_color #1e2019;
-@define-color popover_fg_color #e3e3d8;
+@define-color popover_bg_color #271d1d;
+@define-color popover_fg_color #f0dede;
 
-@define-color card_bg_color #1e2019;
-@define-color card_fg_color #e3e3d8;
+@define-color card_bg_color #271d1d;
+@define-color card_fg_color #f0dede;
 
-@define-color dialog_bg_color #12140d;
-@define-color dialog_fg_color #e3e3d8;
+@define-color dialog_bg_color #1a1111;
+@define-color dialog_fg_color #f0dede;
 
-@define-color overview_bg_color #1e2019;
-@define-color overview_fg_color #e3e3d8;
+@define-color overview_bg_color #271d1d;
+@define-color overview_fg_color #f0dede;
 
-@define-color sidebar_bg_color #1e2019;
-@define-color sidebar_fg_color #e3e3d8;
+@define-color sidebar_bg_color #271d1d;
+@define-color sidebar_fg_color #f0dede;
 @define-color sidebar_backdrop_color @window_bg_color;
 @define-color sidebar_border_color @window_bg_color;
 
-@define-color secondary_sidebar_bg_color #12140d;
-@define-color secondary_sidebar_fg_color #e3e3d8;
+@define-color secondary_sidebar_bg_color #1a1111;
+@define-color secondary_sidebar_fg_color #f0dede;
 
 /* Focused selection states */
 @define-color theme_selected_bg_color @accent_bg_color;
@@ -60,9 +60,9 @@
 @define-color theme_unfocused_selected_fg_color @accent_fg_color;
 
 :root {
-    --accent-color: #b7d085;
-    --accent-bg-color: #b7d085; 
-    --accent-fg-color: #253600;
+    --accent-color: #ffb3b3;
+    --accent-bg-color: #ffb3b3; 
+    --accent-fg-color: #561d20;
 
     --destructive-bg-color: #ffb4ab;
     --destructive-fg-color: #690005;
@@ -71,40 +71,40 @@
     --error-fg-color: #690005;
     --error-color: #ffb4ab;
 
-    --window-bg-color: #12140d;
-    --window-fg-color: #e3e3d8;
+    --window-bg-color: #1a1111;
+    --window-fg-color: #f0dede;
 
-    --view-bg-color: #12140d;
-    --view-fg-color: #e3e3d8;
+    --view-bg-color: #1a1111;
+    --view-fg-color: #f0dede;
 
-    --headerbar-bg-color: #12140d;
-    --headerbar-fg-color: #e3e3d8;
+    --headerbar-bg-color: #1a1111;
+    --headerbar-fg-color: #f0dede;
     --headerbar-backdrop-color: @window_bg_color;
 
-    --popover-bg-color: #1e2019;
-    --popover-fg-color: #e3e3d8;
+    --popover-bg-color: #271d1d;
+    --popover-fg-color: #f0dede;
 
-    --card-bg-color: #1e2019;
-    --card-fg-color: #e3e3d8;
+    --card-bg-color: #271d1d;
+    --card-fg-color: #f0dede;
 
-    --dialog-bg-color: #12140d;
-    --dialog-fg-color: #e3e3d8;
+    --dialog-bg-color: #1a1111;
+    --dialog-fg-color: #f0dede;
 
-    --overview-bg-color: #1e2019;
-    --overview-fg-color: #e3e3d8;
+    --overview-bg-color: #271d1d;
+    --overview-fg-color: #f0dede;
 
-    --sidebar-bg-color: #1e2019;
-    --sidebar-fg-color: #e3e3d8;
+    --sidebar-bg-color: #271d1d;
+    --sidebar-fg-color: #f0dede;
     --sidebar-backdrop-color: @window_bg_color;
     --sidebar-border-color: @window_bg_color;
 
-    --warning-bg-color: #204e49;
-    --warning-fg-color: #bcece4;
-    --warning-color: #a0d0c8;
+    --warning-bg-color: #5b421a;
+    --warning-fg-color: #ffdeae;
+    --warning-color: #e5c18d;
 
-    --success-color: #c2caab;
-    --success-bg-color: #424a32;
-    --success-fg-color: #dee6c5;
+    --success-color: #e6bdbc;
+    --success-bg-color: #5d3f3f;
+    --success-fg-color: #ffdad9;
     
     --shade-color: rgba(0, 0, 0, 0.36);
 }
