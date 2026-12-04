@@ -27,3 +27,7 @@ unset rc
 # opencode
 export PATH=/home/evanmm/.opencode/bin:$PATH
 . "$HOME/.cargo/env"
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/evanmm/.local/bin:$PATH"

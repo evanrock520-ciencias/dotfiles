@@ -1,19 +1,19 @@
 fzf_theme_opts="\
---color=bg+:#524343
---color=bg:#1a1111
---color=spinner:#f0dede
+--color=bg+:#42474e
+--color=bg:#101418
+--color=spinner:#e0e2e8
 --color=hl:#ffb4ab
---color=fg:#f0dede
+--color=fg:#e0e2e8
 --color=header:#ffb4ab
---color=info:#ffb3b3
---color=pointer:#f0dede
---color=marker:#d7c1c1
---color=fg+:#f0dede
---color=prompt:#ffb3b3
+--color=info:#99ccfa
+--color=pointer:#e0e2e8
+--color=marker:#c2c7ce
+--color=fg+:#e0e2e8
+--color=prompt:#99ccfa
 --color=hl+:#ffb4ab
---color=selected-bg:#524343
---color=border:#524343
---color=label:#f0dede"
+--color=selected-bg:#42474e
+--color=border:#42474e
+--color=label:#e0e2e8"
 
 export FZF_DEFAULT_OPTS="${FZF_DEFAULT_OPTS:+$FZF_DEFAULT_OPTS
 }$fzf_theme_opts"
