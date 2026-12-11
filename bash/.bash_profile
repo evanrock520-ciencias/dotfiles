@@ -2,12 +2,10 @@
 
 # Get the aliases and functions
 if [ -f ~/.bashrc ]; then
-    . ~/.bashrc
+  . ~/.bashrc
 fi
 
 # User specific environment and startup programs
-. "$HOME/.cargo/env"
-
 
 # Added by Antigravity CLI installer
 export PATH="/home/evanmm/.local/bin:$PATH"

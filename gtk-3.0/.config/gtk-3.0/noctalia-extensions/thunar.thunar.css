@@ -1,35 +1,35 @@
 /* Base Window */
 window.thunar,
 .thunar {
-    background-color: #101418;
-    color: #e0e2e8;
+    background-color: #141318;
+    color: #e6e1e9;
 }
 
 /* Sidebar */
 .thunar .sidebar,
 .thunar .sidebar .view,
 .thunar .sidebar treeview.view {
-    background-color: #181c20;
-    color: #c2c7ce;
+    background-color: #1c1b20;
+    color: #cac4cf;
 }
 
 .thunar .sidebar treeview.view:hover:not(:selected) {
-    background-color: #272a2e;
-    color: #e0e2e8;
+    background-color: #2b292f;
+    color: #e6e1e9;
 }
 
 .thunar .sidebar treeview.view:selected,
 .thunar .sidebar treeview.view:selected:hover,
 .thunar .sidebar treeview.view:selected label,
 .thunar .sidebar treeview.view:selected:hover label {
-    background-color: #99ccfa;
-    color: #003351;
+    background-color: #cdbdff;
+    color: #34275e;
 }
 
 .thunar .sidebar treeview.view:selected:backdrop,
 .thunar .sidebar treeview.view:selected:backdrop label {
-    background-color: #272a2e;
-    color: #c2c7ce;
+    background-color: #2b292f;
+    color: #cac4cf;
 }
 
 /* Main File View (Icon, Compact, and Detailed List Views) */
@@ -37,28 +37,28 @@ window.thunar,
 .thunar .standard-view .view,
 .thunar .standard-view exo-icon-view,
 .thunar .standard-view treeview.view {
-    background-color: #101418;
-    color: #e0e2e8;
+    background-color: #141318;
+    color: #e6e1e9;
 }
 
 /* Detailed List View Column Headers (Ctrl+2) */
 .thunar .standard-view treeview.view header button {
-    background-color: #181c20;
-    color: #c2c7ce;
-    border-color: #42474e;
+    background-color: #1c1b20;
+    color: #cac4cf;
+    border-color: #48454e;
 }
 
 .thunar .standard-view treeview.view header button label {
-    color: #c2c7ce;
+    color: #cac4cf;
 }
 
 .thunar .standard-view treeview.view header button:hover {
-    background-color: #272a2e;
-    color: #e0e2e8;
+    background-color: #2b292f;
+    color: #e6e1e9;
 }
 
 .thunar .standard-view treeview.view header button:hover label {
-    color: #e0e2e8;
+    color: #e6e1e9;
 }
 
 /* File Selection (Excludes .rubberband so drag-selection doesn't turn solid) */
@@ -68,16 +68,16 @@ window.thunar,
 .thunar .standard-view exo-icon-view:selected:hover:not(.rubberband),
 .thunar .standard-view treeview.view:selected:hover:not(.rubberband),
 .thunar .standard-view .view:selected:hover:not(.rubberband) {
-    background-color: #99ccfa;
-    color: #003351;
+    background-color: #cdbdff;
+    color: #34275e;
 }
 
 /* Unfocused Window / Inactive Split Pane (F3) Selection */
 .thunar .standard-view exo-icon-view:selected:backdrop:not(.rubberband),
 .thunar .standard-view treeview.view:selected:backdrop:not(.rubberband),
 .thunar .standard-view .view:selected:backdrop:not(.rubberband) {
-    background-color: #313539;
-    color: #c2c7ce;
+    background-color: #36343a;
+    color: #cac4cf;
 }
 
 /* Drag-Selection Box (Rubberband) - Subtle 10% tint + solid border */
@@ -91,20 +91,20 @@ window.thunar,
 .thunar .standard-view exo-icon-view.view.rubberband,
 .thunar .standard-view exo-icon-view.view.rubberband:selected,
 .thunar .standard-view treeview.view rubberband {
-    background-color: alpha(#99ccfa, 0.10);
-    border-color: #99ccfa;
+    background-color: alpha(#cdbdff, 0.10);
+    border-color: #cdbdff;
 }
 
 /* Text Selection (Location Entry) */
 .thunar selection,
 .thunar entry selection {
-    background-color: #99ccfa;
-    color: #003351;
+    background-color: #cdbdff;
+    color: #34275e;
 }
 
 /* Split-Pane & Sidebar Divider */
 .thunar paned > separator {
-    background-color: #42474e;
+    background-color: #48454e;
 }
 
 /* Menubar (Ctrl+M) & Toolbars */
@@ -112,42 +112,42 @@ window.thunar,
 window.thunar toolbar,
 .thunar toolbar,
 window.thunar toolbar#location-toolbar {
-    background-color: #1c2024;
-    color: #e0e2e8;
-    border-color: #42474e;
+    background-color: #211f24;
+    color: #e6e1e9;
+    border-color: #48454e;
 }
 
 .thunar menubar > menuitem:hover,
 .thunar menubar > menuitem:hover > label,
 .thunar menubar > menuitem:hover > box > label {
-    background-color: #99ccfa;
-    color: #003351;
+    background-color: #cdbdff;
+    color: #34275e;
 }
 
 .thunar toolbar button:hover {
-    background-color: #272a2e;
+    background-color: #2b292f;
     background-image: none;
     box-shadow: none;
-    color: #e0e2e8;
+    color: #e6e1e9;
 }
 
 .thunar toolbar button:hover label,
 .thunar toolbar button:hover image {
-    color: #e0e2e8;
+    color: #e6e1e9;
 }
 
 .thunar toolbar button:disabled,
 .thunar toolbar button:disabled label,
 .thunar toolbar button:disabled image {
-    color: #8c9198;
+    color: #938f99;
 }
 
 /* Path Bar Container */
 .thunar toolbar .path-bar,
 .thunar .path-bar {
-    background-color: #1c2024;
+    background-color: #211f24;
     background-image: none;
-    border-color: #42474e;
+    border-color: #48454e;
 }
 
 /* Path Bar - Base & Inactive Buttons (Rest) */
@@ -158,11 +158,11 @@ window.thunar toolbar#location-toolbar {
 .thunar toolbar .path-bar button.location-button:not(:checked),
 window.thunar toolbar#location-toolbar > toolitem > widget > widget.linked.path-bar > button,
 window.thunar toolbar#location-toolbar > toolitem > widget > widget.linked.path-bar > button.path-bar-button:not(:checked) {
-    background-color: #272a2e;
+    background-color: #2b292f;
     background-image: none;
     box-shadow: none;
-    border-color: #42474e;
-    color: #c2c7ce;
+    border-color: #48454e;
+    color: #cac4cf;
 }
 
 .thunar toolbar .path-bar button label,
@@ -175,7 +175,7 @@ window.thunar toolbar#location-toolbar > toolitem > widget > widget.linked.path-
 .thunar toolbar .path-bar button.path-bar-button:not(:checked) image,
 .thunar toolbar .path-bar button.location-button:not(:checked) label,
 .thunar toolbar .path-bar button.location-button:not(:checked) image {
-    color: #c2c7ce;
+    color: #cac4cf;
 }
 
 /* Path Bar - Inactive Buttons (Hover) */
@@ -184,11 +184,11 @@ window.thunar toolbar#location-toolbar > toolitem > widget > widget.linked.path-
 .thunar toolbar .path-bar button.location-button:hover:not(:checked),
 window.thunar toolbar#location-toolbar > toolitem > widget > widget.linked.path-bar > button:hover:not(:checked),
 window.thunar toolbar#location-toolbar > toolitem > widget > widget.linked.path-bar > button.path-bar-button:hover:not(:checked) {
-    background-color: #313539;
+    background-color: #36343a;
     background-image: none;
     box-shadow: none;
-    border-color: #8c9198;
-    color: #e0e2e8;
+    border-color: #938f99;
+    color: #e6e1e9;
 }
 
 .thunar toolbar .path-bar button:hover:not(:checked) label,
@@ -197,7 +197,7 @@ window.thunar toolbar#location-toolbar > toolitem > widget > widget.linked.path-
 .thunar toolbar .path-bar button.path-bar-button:hover:not(:checked) image,
 .thunar toolbar .path-bar button.location-button:hover:not(:checked) label,
 .thunar toolbar .path-bar button.location-button:hover:not(:checked) image {
-    color: #e0e2e8;
+    color: #e6e1e9;
 }
 
 /* Path Bar - Active Directory Button (:checked and :checked:hover) */
@@ -210,11 +210,11 @@ window.thunar toolbar#location-toolbar > toolitem > widget > widget.linked.path-
 window.thunar toolbar#location-toolbar > toolitem > widget > widget.linked.path-bar > button:checked,
 window.thunar toolbar#location-toolbar > toolitem > widget > widget.linked.path-bar > button.toggle.path-bar-button:checked,
 window.thunar toolbar#location-toolbar > toolitem > widget > widget.linked.path-bar > button.toggle.path-bar-button:checked:hover {
-    background-color: #99ccfa;
+    background-color: #cdbdff;
     background-image: none;
     box-shadow: none;
-    border-color: #99ccfa;
-    color: #003351;
+    border-color: #cdbdff;
+    color: #34275e;
 }
 
 .thunar toolbar .path-bar button:checked label,
@@ -233,106 +233,106 @@ window.thunar toolbar#location-toolbar > toolitem > widget > widget.linked.path-
 window.thunar toolbar#location-toolbar > toolitem > widget > widget.linked.path-bar > button:checked:hover label,
 window.thunar toolbar#location-toolbar > toolitem > widget > widget.linked.path-bar > button.toggle.path-bar-button:checked label,
 window.thunar toolbar#location-toolbar > toolitem > widget > widget.linked.path-bar > button.toggle.path-bar-button:checked:hover label {
-    color: #003351;
+    color: #34275e;
 }
 
 /* Entries (Location Bar) */
 .thunar entry {
-    background-color: #272a2e;
+    background-color: #2b292f;
     background-image: none;
     box-shadow: none;
-    color: #e0e2e8;
-    border-color: #42474e;
+    color: #e6e1e9;
+    border-color: #48454e;
 }
 
 .thunar entry:focus {
-    background-color: #313539;
+    background-color: #36343a;
     background-image: none;
     box-shadow: none;
-    border-color: #99ccfa;
+    border-color: #cdbdff;
 }
 
 /* Tabs (Notebook) */
 .thunar notebook,
 .thunar notebook header {
-    background-color: #181c20;
-    border-color: #42474e;
+    background-color: #1c1b20;
+    border-color: #48454e;
 }
 
 .thunar notebook tab {
-    background-color: #181c20;
-    color: #c2c7ce;
+    background-color: #1c1b20;
+    color: #cac4cf;
     border-color: transparent;
 }
 
 .thunar notebook tab label,
 .thunar notebook tab button image {
-    color: #c2c7ce;
+    color: #cac4cf;
 }
 
 .thunar notebook tab:hover:not(:checked) {
-    background-color: #1c2024;
-    color: #e0e2e8;
-    border-color: #42474e;
+    background-color: #211f24;
+    color: #e6e1e9;
+    border-color: #48454e;
 }
 
 .thunar notebook tab:hover:not(:checked) label,
 .thunar notebook tab:hover:not(:checked) button image {
-    color: #e0e2e8;
+    color: #e6e1e9;
 }
 
 .thunar notebook tab:checked {
-    background-color: #272a2e;
-    color: #e0e2e8;
-    border-color: #42474e;
+    background-color: #2b292f;
+    color: #e6e1e9;
+    border-color: #48454e;
 }
 
 .thunar notebook tab:checked label,
 .thunar notebook tab:checked button image {
-    color: #e0e2e8;
+    color: #e6e1e9;
 }
 
 .thunar notebook tab button:hover image {
-    color: #99ccfa;
+    color: #cdbdff;
 }
 
 /* Statusbar */
 .thunar statusbar,
 .thunar statusbar label {
-    background-color: #181c20;
-    color: #c2c7ce;
-    border-color: #42474e;
+    background-color: #1c1b20;
+    color: #cac4cf;
+    border-color: #48454e;
 }
 
 /* Scrollbars */
 .thunar scrollbar {
-    background-color: #101418;
+    background-color: #141318;
 }
 
 .thunar scrollbar slider {
-    background-color: #42474e;
+    background-color: #48454e;
 }
 
 .thunar scrollbar slider:hover {
-    background-color: #c2c7ce;
+    background-color: #cac4cf;
 }
 
 .thunar scrollbar slider:active {
-    background-color: #99ccfa;
+    background-color: #cdbdff;
 }
 
 /* Attached Thunar Menus (e.g., Ctrl+M Menubar Dropdowns & Submenus) */
 .thunar menu,
 .thunar .menu {
-    background-color: #1c2024;
-    border-color: #42474e;
-    color: #e0e2e8;
+    background-color: #211f24;
+    border-color: #48454e;
+    color: #e6e1e9;
 }
 
 .thunar menu menuitem,
 .thunar .menu menuitem {
     background-color: transparent;
-    color: #e0e2e8;
+    color: #e6e1e9;
 }
 
 .thunar menu menuitem:not(:hover):not(:disabled) > label,
@@ -341,18 +341,18 @@ window.thunar toolbar#location-toolbar > toolitem > widget > widget.linked.path-
 .thunar menu menuitem:not(:hover):not(:disabled) > image,
 .thunar .menu menuitem:not(:hover):not(:disabled) > label,
 .thunar .menu menuitem:not(:hover):not(:disabled) > box > label {
-    color: #e0e2e8;
+    color: #e6e1e9;
 }
 
 .thunar menu menuitem:not(:hover):not(:disabled) > accelerator,
 .thunar menu menuitem:not(:hover):not(:disabled) > box > accelerator {
-    color: #c2c7ce;
+    color: #cac4cf;
 }
 
 .thunar menu menuitem:hover:not(:disabled),
 .thunar .menu menuitem:hover:not(:disabled) {
-    background-color: #99ccfa;
-    color: #003351;
+    background-color: #cdbdff;
+    color: #34275e;
 }
 
 .thunar menu menuitem:hover:not(:disabled) > label,
@@ -365,7 +365,7 @@ window.thunar toolbar#location-toolbar > toolitem > widget > widget.linked.path-
 .thunar .menu menuitem:hover:not(:disabled) > box > label,
 .thunar .menu menuitem:hover:not(:disabled) > arrow,
 .thunar .menu menuitem:hover:not(:disabled) > image {
-    color: #003351;
+    color: #34275e;
 }
 
 .thunar menu menuitem:disabled,
@@ -376,27 +376,27 @@ window.thunar toolbar#location-toolbar > toolitem > widget > widget.linked.path-
 .thunar menu menuitem:disabled > image,
 .thunar .menu menuitem:disabled,
 .thunar .menu menuitem:disabled > label {
-    color: #8c9198;
+    color: #938f99;
 }
 
 .thunar menu menuitem > check,
 .thunar menu menuitem > radio {
-    color: #c2c7ce;
+    color: #cac4cf;
 }
 
 .thunar menu menuitem > check:checked,
 .thunar menu menuitem > radio:checked {
-    color: #99ccfa;
+    color: #cdbdff;
 }
 
 .thunar menu menuitem:hover:not(:disabled) > check,
 .thunar menu menuitem:hover:not(:disabled) > radio,
 .thunar menu menuitem:hover:not(:disabled) > check:checked,
 .thunar menu menuitem:hover:not(:disabled) > radio:checked {
-    color: #003351;
+    color: #34275e;
 }
 
 .thunar menu separator,
 .thunar .menu separator {
-    background-color: #42474e;
+    background-color: #48454e;
 }
