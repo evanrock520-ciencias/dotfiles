@@ -1,9 +1,160 @@
 [bar.default]
-shadow = false
+background_opacity = 0.7999999821186066
+capsule = true
+capsule_foreground = "primary"
+capsule_radius = 32
+capsule_thickness = 0.819999985396862
+center = [ "clock", "media" ]
 contact_shadow = false
+end = [ "network", "bluetooth", "volume", "battery", "session" ]
+font_family = "IBM Plex Sans"
+margin_edge = 4
+radius = 32
+shadow = false
+start = [ "workspaces" ]
+thickness = 36
+widget_spacing = 8
 
 [dock]
+background_opacity = 0.7999999821186066
+concave_edge_corners = false
+enabled = true
+icon_size = 64
+pinned = [ "kitty", "zen", "com.microsoft.VSCode", "blender", "libresprite", "mpv", "com.spotify.Client" ]
+radius = 32
 shadow = false
+show_dots = true
 
-[shell.panel]
-shadow = false
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-login-box@DP-2", "lockscreen-login-box@DP-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-2"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "DP-2"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-2".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 934.0000610351562
+    cy = 1062.0
+    output = "eDP-1"
+    placement_height = 1244.0
+    placement_width = 1867.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[shell]
+font_family = "IBM Plex Sans"
+settings_window_translucent = true
+
+    [shell.panel]
+    shadow = false
+
+[theme]
+source = "wallpaper"
+wallpaper_scheme = "m3-tonal-spot"
+
+    [theme.templates]
+    builtin_ids = [ "gtk3", "gtk4", "ghostty", "kitty", "luciole", "mango", "qt" ]
+    community_ids = [ "zen-browser", "lazyvim", "fuzzel", "fastfetch", "thunar", "bat", "eza", "fzf", "glow", "lazygit" ]
+
+[wallpaper]
+directory = "~/Pictures/Wallpapers"
+
+    [wallpaper.default]
+    path = "~/Pictures/Wallpapers/earrings.jpg"
+
+    [wallpaper.last]
+    path = "~/Pictures/Wallpapers/earrings.jpg"
+
+    [wallpaper.monitors.DP-2]
+    path = "~/Pictures/Wallpapers/wallhaven-l8ek1y.jpg"
+
+    [wallpaper.monitors.eDP-1]
+    path = "~/Pictures/Wallpapers/earrings.jpg"
+
+[widget.media]
+album_art_only = true
+hide_when_no_media = true
+
+[widget.workspaces]
+style = "minimal"
