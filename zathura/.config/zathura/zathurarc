@@ -1,4 +1,0 @@
-set adjust-open width
-set zoom-step 15
-
-include /home/evanmm/.config/zathura/noctaliarc

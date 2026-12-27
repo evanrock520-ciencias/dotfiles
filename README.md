@@ -1,41 +1,35 @@
 # Dotfiles
 
-Configuración personal de MangoWM y del escritorio, conservando Noctalia.
-Cada paquete replica las rutas relativas al directorio personal.
-
-## Aplicar con GNU Stow
+Configuración personal de MangoWM, Noctalia, Bash, Fish, Neovim y otras aplicaciones.
+Instala chezmoi y ejecuta estos comandos desde la raíz del clon.
 
 ```bash
-cd ~/.dotfiles
-stow --simulate --verbose --target="$HOME" --no-folding $(cat packages.txt)
-stow --target="$HOME" --no-folding $(cat packages.txt)
+chezmoi init --source "$PWD"
+chezmoi diff
+chezmoi apply --dry-run --verbose
+chezmoi apply
 ```
 
-En otro equipo, clonar en `~/.dotfiles` e instalar GNU Stow primero.
-Los archivos existentes deben respaldarse y retirarse antes de enlazar: Stow
-avisa de los conflictos. No usar `--adopt` sin revisar qué se incorporaría.
+Si cambias desde Stow, revisa los enlaces en `chezmoi diff`. Al aplicar, chezmoi
+sustituye los enlaces de Stow por archivos gestionados. Starship conserva su
+enlace al tema de Stellar. Guarda el repositorio de Stow como respaldo y usa
+chezmoi para los cambios posteriores.
 
 ## Guardar cambios
 
+Para editar una plantilla como la de Fish, usa `chezmoi edit ~/.config/fish/config.fish`
+y aplica el cambio con `chezmoi apply ~/.config/fish/config.fish`.
+Para guardar cambios hechos directamente en un archivo sin plantilla:
+
 ```bash
-cd ~/.dotfiles
-git status
-git add <archivos>
-git commit -m "Describe el cambio"
+chezmoi re-add ~/.config/kitty/kitty.conf
+chezmoi cd
+git diff
 ```
 
-Para retirar los enlaces de un paquete: `stow --target="$HOME" --no-folding -D mango`.
-Esto conserva los archivos del repositorio.
+Noctalia puede regenerar los temas. Revisa `chezmoi status` y usa `chezmoi re-add`
+con las rutas que quieras conservar. Para cambiar el tema de Starship, revisa
+también el enlace en `~/.config/starship.toml` y la configuración de Stellar.
 
-## Alcance
-
-Incluye escritorio, temas, lanzadores, terminales, Bash, Fish (sin variables de
-sesión), Starship y Neovim. `packages.txt` enumera los paquetes.
-Starship se guardó como archivo con el contenido del tema activo.
-No incluye contraseñas, perfiles de navegador, historial, datos de aplicaciones,
-wallpapers, fuentes ni los binarios de las herramientas. Hay rutas personales
-y dependencias del equipo original que deberán adaptarse en otro equipo.
-
-Noctalia puede regenerar temas; revisar `git status` después de cambiar colores.
-Los enlaces son por archivo para conservar las carpetas y los archivos locales
-que no se versionan. Noctalia sigue habilitada.
+Las plantillas usan el directorio personal de cada equipo. Los fondos de
+pantalla, las fuentes y los programas se instalan por separado.
